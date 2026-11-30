@@ -12,8 +12,7 @@ PerkPoint Rewards is a customized academic web application for managing a points
 
 ## Important project acknowledgement
 
-This edition is an adaptation of the original **Customer Loyalty Rewards System** project by **Paresh Munjani** (original repository: `https://github.com/pareshmunjani/customer-loyalty-rewards`). The original PHP application structure and core loyalty workflow are retained. The changes listed above are the customizations in this edition. If submitting this for coursework, follow your institution's collaboration and source-attribution rules and be prepared to explain the code.
-
+This project has been customized and enhanced as part of an academic assignment. The modifications include a new PerkPoint Rewards branding, redesigned user interface, improved navigation, and an additional Help & FAQs section. The project has been adapted from an existing Customer Loyalty Rewards System.
 ## Technology stack
 
 - Core PHP 8.1+
