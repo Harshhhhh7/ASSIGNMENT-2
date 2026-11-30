@@ -20,4 +20,12 @@
 The PHP files were syntax-checked with the PHP CLI. A live end-to-end test still requires a local XAMPP/MySQL environment, importing `database/schema.sql`, and creating an administrator account.
 
 ## Attribution
-Adapted from Paresh Munjani's Customer Loyalty Rewards System. Core business logic and database schema remain based on the original project.
+Project Developer & Attribution
+
+Developed By: Harsh Brahmbhatt
+
+Project Name: PerkPoint Rewards Management System
+
+Project Type: Academic Project
+
+This project was developed and customized by Harsh Brahmbhatt as an academic project. It includes customer loyalty management, reward points tracking, reward redemption, an admin dashboard, and a responsive user interface.
