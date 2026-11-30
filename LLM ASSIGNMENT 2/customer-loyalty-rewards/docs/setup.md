@@ -16,7 +16,7 @@ Install the following software:
 Open a terminal and run:
 
 ```bash
-git clone https://github.com/pareshmunjani/customer-loyalty-rewards
+git clone https://github.com/Harshhhhh7/ASSIGNMENT-2
 ```
 
 Move the project folder into:
